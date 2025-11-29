@@ -1,0 +1,139 @@
+/* this file is in UTF-8 format! */
+
+"title" = "SOGo";
+"Username" = "Όνομα χρήστη";
+"Password" = "Κωδικός";
+"Domain" = "Τομέας";
+"Remember username" = "Να θυμάσαι το όνομα χρήστη";
+"Connect" = "Σύνδεση";
+
+/* Appears while authentication is in progress */
+"Authenticating" = "Γίνεται είσοδος";
+
+/* Appears when authentication succeeds */
+"Welcome" = "Καλώς ήλθατε";
+
+"Authentication Failed" = "Η είσοδος απέτυχε";
+"Wrong username or password." = "Λάθος όνομα χρήστη ή κωδικός.";
+"Retry" = "Επανάληψη";
+"Login failed due to unhandled error case:" = "Η είσοδος απέτυχε λόγω κάποιου αγνώστου σφάλματος:";
+"cookiesNotEnabled" = "Δεν μπορείτε να συνδεθείτε γιατί τα cookies είναι απενεργοποιημένα. Παρακαλώ ενεργοποιήστε τα cookies και προσπαθήστε ξανά.";
+"browserNotCompatible" = "Το πρόγραμμα περιήγησης που χρησιμοποιείτε δεν υποστηρίζεται από αυτή την εφαρμογή. Σας προτείνουμε το Firefox. Πατήστε στον παρακάτω σύνδεσμο για να κατεβάσετε την πιο πρόσφατη έκδοση.";
+"alternativeBrowsers" = "Εναλλακτικά, μπορείτε να χρησιμοποιήσετε κάποιο από τα παρακάτω συμβατά προγράμματα περιήγησης";
+"alternativeBrowserSafari" = "Εναλλακτικά, μπορείτε επίσης να χρησιμοποιήσετε το Safari.";
+
+/* 2FA */
+"Verification Code" = "Κωδικός επαλήθευσης";
+"Enter the 6-digit verification code from your TOTP application." = "Εισάγετε τον 6ψήφιο κωδικό επαλήθευσης από την εφαρμογή TOTP.";
+"You provided an invalid TOTP key." = "Δώσατε ένα άκυρο κλειδί TOTP.";
+"Two-factor authentication has been disabled. Visit the Preferences module to restore two-factor authentication and reconfigure your TOTP application." = "Η σύνδεση δύο βημάτων (2FA) είναι απενεργοποιημένη. Μπορείτε να την ενεργοποιήσετε και να ρυθμίσετε την TOTP εφαρμογή από τις προτιμήσεις σας.";
+
+"Download" = "Λήψη";
+"Language" = "Γλώσσα";
+"choose" = "Επιλέξτε ...";
+"Arabic" = "العربية";
+"Basque" = "Euskara";
+"Bosnian" = "Bosanski";
+"Bulgarian" = "Български";
+"Catalan" = "Català";
+"ChineseChina" = "简体中文";
+"ChineseTaiwan" = "正體中文";
+"Croatian" = "Hrvatski";
+"Czech" = "Česky";
+"Danish" = "Dansk (Danmark)";
+"Dutch" = "Nederlands";
+"English" = "English";
+"Finnish" = "Suomi";
+"French" = "Français";
+"Galician" = "Galego";
+"German" = "Deutsch";
+"Greek" = "Ελληνικά";
+"Hebrew" = "עברית";
+"Hungarian" = "Magyar";
+"Icelandic" = "Íslenska";
+"Indonesian" = "bahasa Indonesia";
+"Italian" = "Italiano";
+"Japanese" = "日本語";
+"Korean" = "한국어";
+"Kazakh" = "Қазақ";
+"Latvian" = "Latviešu";
+"Lithuanian" = "Lietuvių";
+"Macedonian" = "Македонски";
+"Montenegrin" = "Crnogorski";
+"NorwegianBokmal" = "Norsk bokmål";
+"NorwegianNynorsk" = "Norsk nynorsk";
+"Polish" = "Polski";
+"Portuguese" = "Português";
+"BrazilianPortuguese" = "Português brasileiro";
+"Romanian" = "Română";
+"Russian" = "Русский";
+"Serbian" = "Српски";
+"SerbianLatin" = "Srpski";
+"Slovak" = "Slovensky";
+"Slovenian" = "Slovenščina";
+"SpanishSpain" = "Español (España)";
+"SpanishArgentina" = "Español (Argentina)";
+"Swedish" = "Svenska";
+"Thai" = "ภาษา";
+"TurkishTurkey" = "Türkçe (Türkiye)";
+"Ukrainian" = "Українська";
+"Welsh" = "Cymraeg";
+
+"About" = "Σχετικά με την εφαρμογή";
+"AboutBox" = "Το SOGo είναι μία πλήρης εφαρμογή groupware με έμφαση στην ευκολία χρήσης και την επεκτασιμότητα. Αναπτύσσεται απο τις Inverse και Alinto.<br/><br/>
+Έχει ένα πλούσιο σε δυνατότητες web interface (AJAX-based) και υποστηρίζει πολλά προγράμματα πελάτες με τη χρήση καθιερώμενων πρωτοκόλλων όπως τα CalDAV και CardDAV.<br/><br/>
+Διανέμεται με βάση την άδεια χρήσης <a href=\"http://gnu.org/licenses/gpl.html\">GNU GPL</a> έκδοση 2 ή μεγαλύτερη και κάποια κομμάτια της διανέμονται με βάση την άδεια χρήσης GNU LGPL έκδοση 2. Είναι εντελώς δωρεάν λογισμικό που μπορείτε να το τροποποιήσετε και να το διανείμετε κατά τη βούληση σας. ΔΕΝ διαθέτει κανενός είδους εγγύηση, στα όρια που ορίζει η νομοθεσία.<br/><br/>
+Δείτε <a href=\"http://www.sogo.nu/en/support/community.html\">αυτή τη σελίδα</a> για διάφορες επιλογές υποστήριξης που είναι διαθέσιμες.";
+"Your account was locked due to too many failed attempts." = "Ο λογαριασμός σας έχει κλειδωθεί λόγω πολλών αποτυχημένων προσπαθειών εισόδου.";
+"Your account was locked due to an expired password." = "Ο λογαριασμός σας έχει κλειδωθεί λόγω του ότι έχει λήξει ο κωδικός πρόσβασης.";
+"Login failed due to unhandled error case" = "Η είσοδος απέτυχε λόγω ενός απρόβλεπτου σφάλματος";
+"Change your Password" = "Αλλάξτε τον κωδικό σας";
+"The password was changed successfully." = "Η αλλαγή του κωδικού έγινε με επιτυχία.";
+"Your password has expired, please enter a new one below" = "Ο κωδικός σας έχει λήξει, παρακαλώ εισάγετε έναν καινούργιο";
+"Your password is too weak. Please choose a stronger password to enhance your security" = "Ο κωδικός σας είναι πολύ εύκολος. Παρακαλώ εισάγετε έναν πιο δύσκολο για να ενισχύσετε την ασφάλεια του λογαριασμού σας";
+"Password must not be empty." = "Ο κωδικός είναι υποχρεωτικός.";
+"The passwords do not match. Please try again." = "Οι κωδικοί δεν ταιριάζουν. Παρακαλώ προσπαθήστε ξανά.";
+"Password Grace Period" = "Περίοδος χάριτος για τον κωδικό";
+"You have %{0} logins remaining before your account is locked. Please change your password in the preference dialog." = "Έχετε ακόμη %{0} προσπάθειες εισόδου πριν κλειδωθεί ο λογαριασμός σας. Παρακαλώ αλλάξτε τον κωδικό σας στο παράθυρο των προτιμήσεων.";
+"Password about to expire" = "Ο κωδικός σας πρόκειται να λήξει σύντομα";
+"Your password is going to expire in %{0} %{1}." = "Ο κωδικός σας πρόκειται να λήξει σε %{0} %{1}.";
+"days" = "ημέρες";
+"hours" = "ώρες";
+"minutes" = "λεπτά";
+"seconds" = "δευτερόλεπτα";
+"Password change failed" = "Η αλλαγή του κωδικού απέτυχε";
+"Password change failed - Permission denied" = "Η αλλαγή του κωδικού απέτυχε - Ανεπαρκή δικαιώματα";
+"Password change failed - Insufficient password quality" = "Η αλλαγή του κωδικού απέτυχε - Ανεπαρκής ποιότητα κωδικού";
+"Password change failed - Password is too short" = "Η αλλαγή του κωδικού απέτυχε - Ο κωδικός είναι πολύ μικρός";
+"Password change failed - Password is too young" = "Η αλλαγή του κωδικού απέτυχε - Ο κωδικός είναι πολύ καινούργιος";
+"Password change failed - Password is in history" = "Η αλλαγή του κωδικού απέτυχε - Ο κωδικός έχει χρησιμοποιηθεί ξανά";
+"Unhandled policy error: %{0}" = "Απρόβλεπτο σφάλμα πολιτικής ασφαλείας: %{0}";
+"Unhandled error response" = "Απρόβλεπτο σφάλμα στην απόκριση";
+"Password change is not supported." = "Η αλλαγή του κωδικού δεν υποστηρίζεται.";
+"Unhandled HTTP error code: %{0}" = "Απρόβλεπτος HTTP κωδικός σφάλματος: %{0}";
+"Current password" = "Τρέχω κωδικός";
+"New password" = "Νέος κωδικός";
+"Passwords don't match" = "Οι κωδικοί δεν ταιριάζουν";
+"Confirmation" = "Επιβεβαίωση";
+"Change" = "Αλλαγή";
+"Cancel" = "Ακύρωση";
+"Please wait..." = "Παρακαλώ περιμένετε...";
+"Close" = "Κλείσιμο";
+"Missing search parameter" = "Λείπει η παράμετρος αναζήτησης";
+"Missing type parameter" = "Λείπει ο τύπος παραμέτρου";
+
+/* Password Recovery */
+"Secondary e-mail" = "E-mail επαναφοράς κωδικού";
+"Answer" = "Απάντηση";
+"Password lost" = "Ο κωδικός χάθηκε";
+"No password recovery method has been defined for this user" = "Δεν υπάρχει τρόποπς επαναφοράς κωδικού για αυτόν τον χρήστη";
+"Invalid secret question answer" = "Λανθασμένη απάντηση στη μυστική ερώτηση ασφαλείας";
+"Next" = "Επόμενο";
+"Back" = "Προηγούμενο";
+"Please enter a new password below" = "Παρακαλώ εισάγετε ένα καινούργιο κωδικό";
+"A link will be sent to %{0}" = "Ένας σύνδεσμος θα σταλεί στο %{0}";
+"A password reset link has been sent, please check your recovery e-mail mailbox and click on the link" = "Έγινε αποστολή του συνδέσμου επαναφοράς κωδικού. Παρακαλώ ελέγξτε το E-mail σας επαναφοράς κωδικού και ακολουθήστε τον σύνδεσμο.";
+"Invalid configuration for email password recovery" = "Οι ρυθμίσεις για τη διαδικασία επαναφοράς κωδικού δεν είναι έγκυρες";
+"Password recovery email in error" = "Πρόβλημα με το E-mail επαναφοράς κωδικού";
+"Password reset" = "Επαναφορά κωδικού";
+"Hi %{0},\nThere was a request to change your password!\n\nIf you did not make this request then please ignore this email.\n\nOtherwise, please click this link to change your password: %{1}" = "Γεια σας %{0},\nΥπήρξε ένα αίτημα επαναφοράς του κωδικού σας!\n\nΑν δεν το κάνατε εσείς παρακαλώ αγνοήστε αυτό το μήνυμα.\n\nΔιαφορετικά, ακολουθήστε αυτό τον σύνδεσμο για να επαναφέρετε τον κωδικό σας: %{1}";
